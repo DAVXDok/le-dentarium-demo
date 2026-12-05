@@ -1,0 +1,12 @@
+{
+  "name": "le-dentarium-demo",
+  "version": "1.0.0",
+  "description": "Le Dentarium - Landing page demo with BIO-DIGITAL design system",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Static site - run via web server'"
+  },
+  "keywords": ["dentistry", "landing-page", "bio-digital"],
+  "author": "OKOU Paul David Sabin",
+  "license": "MIT"
+}
